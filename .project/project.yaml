@@ -1,0 +1,35 @@
+# .project/project.yaml - CNCF Project Configuration
+# https://github.com/cncf/automation/tree/main/utilities/dot-project
+# 
+# This file contains standard CNCF .project fields.
+# Extension fields are in separate files (darnit.yaml, etc.)
+
+name: gittuf
+description: ''
+schema_version: '1.0'
+type: software
+maturity_log: []
+repositories: []
+social: {}
+mailing_lists: []
+security:
+  policy:
+    path: SECURITY.md
+  contact: jcappos@nyu.edu
+governance:
+  contributing:
+    path: CONTRIBUTING.md
+  codeowners:
+    path: CODEOWNERS
+  maintainers:
+    path: GOVERNANCE.md
+legal:
+  license:
+    path: LICENSE
+documentation:
+  readme:
+    path: README.md
+  support:
+    path: SUPPORT.md
+  changelog: $EVIDENCE.relative_path
+audits: []
